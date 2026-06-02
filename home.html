@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>PlanVest – Services</title>
+  <title>PlanVest – Smart Financial Planning</title>
 
   <!-- Google Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
@@ -11,23 +11,26 @@
   <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
 
-  <!-- External CSS -->
-  <link rel="stylesheet" href="css/style.css"/>
+  <!-- Shared styles (variables, navbar, buttons, stats, footer-cta, etc.) -->
+  <link rel="stylesheet" href="css/styles.css"/>
+
+  <!-- Homepage-specific styles -->
+  <link rel="stylesheet" href="css/home.css"/>
 </head>
 <body>
 
   <!-- ===== NAVBAR ===== -->
   <header class="navbar">
     <div class="nav-container">
-      <a href="#" class="nav-logo">
+      <a href="home.html" class="nav-logo">
         <i class="fa-solid fa-seedling"></i> PlanVest
       </a>
       <nav class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="about.html">About Us</a>
-        <a href="services.html" class="has-dropdown">Services <i class="fa-solid fa-chevron-down fa-xs"></i></a>
-        <a href="pages.html" class="has-dropdown">Pages <i class="fa-solid fa-chevron-down fa-xs"></i></a>
-        <a href="contact.html">Contact Us</a>
+        <a href="home.html" class="nav-active">Home</a>
+        <a href="#">About Us</a>
+        <a href="index.html" class="has-dropdown">Services <i class="fa-solid fa-chevron-down fa-xs"></i></a>
+        <a href="#" class="has-dropdown">Pages <i class="fa-solid fa-chevron-down fa-xs"></i></a>
+        <a href="#">Contact Us</a>
       </nav>
       <button class="nav-mobile-toggle" aria-label="Toggle menu">
         <i class="fa-solid fa-bars"></i>
@@ -35,114 +38,241 @@
     </div>
   </header>
 
-  <!-- ===== HERO BANNER ===== -->
-  <section class="hero-banner">
-    <div class="hero-overlay"></div>
-    <div class="hero-content">
-      <h1 class="hero-title">Services</h1>
-      <p class="hero-breadcrumb">
-        <a href="index.html">Home</a>
-        <i class="fa-solid fa-arrow-right fa-xs"></i>
-        <span>Services</span>
-      </p>
+  <!-- ===== HERO ===== -->
+  <section class="home-hero">
+    <div class="home-hero__bg"></div>
+    <div class="home-hero__overlay"></div>
+
+    <div class="container home-hero__inner">
+      <div class="home-hero__text">
+        <span class="section-badge section-badge--light">
+          <i class="fa-solid fa-circle-dot fa-xs"></i> Trusted by 1500+ Clients
+        </span>
+        <h1 class="home-hero__title">
+          Your Path to<br/>
+          <span class="home-hero__title-accent">Financial Freedom</span><br/>
+          Starts Here
+        </h1>
+        <p class="home-hero__desc">
+          We help individuals and institutions build lasting wealth through
+          smart, personalised investment strategies and expert financial guidance.
+        </p>
+        <div class="home-hero__actions">
+          <a href="index.html" class="btn btn--primary">
+            Explore Services <i class="fa-solid fa-arrow-up-right"></i>
+          </a>
+          <a href="#about" class="btn btn--ghost">
+            <i class="fa-solid fa-play"></i> How It Works
+          </a>
+        </div>
+      </div>
+
+      <div class="home-hero__card-wrap">
+        <!-- Floating portfolio snapshot card -->
+        <div class="hero-snapshot">
+          <div class="snapshot-header">
+            <span class="snapshot-label">
+              <i class="fa-solid fa-chart-area"></i> Portfolio Overview
+            </span>
+            <span class="snapshot-badge">Live</span>
+          </div>
+          <div class="snapshot-value">$128,450<span>.00</span></div>
+          <div class="snapshot-change positive">
+            <i class="fa-solid fa-arrow-trend-up"></i> +12.4% this month
+          </div>
+          <div class="snapshot-bars">
+            <div class="bar-item">
+              <div class="bar-label">Stocks</div>
+              <div class="bar-track"><div class="bar-fill" style="width:68%"></div></div>
+              <div class="bar-pct">68%</div>
+            </div>
+            <div class="bar-item">
+              <div class="bar-label">Real Estate</div>
+              <div class="bar-track"><div class="bar-fill" style="width:20%"></div></div>
+              <div class="bar-pct">20%</div>
+            </div>
+            <div class="bar-item">
+              <div class="bar-label">Bonds</div>
+              <div class="bar-track"><div class="bar-fill bar-fill--muted" style="width:12%"></div></div>
+              <div class="bar-pct">12%</div>
+            </div>
+          </div>
+          <div class="snapshot-avatars">
+            <div class="avatar-stack">
+              <span class="avatar">JD</span>
+              <span class="avatar">KL</span>
+              <span class="avatar">MS</span>
+            </div>
+            <span class="snapshot-clients">2,400+ active investors</span>
+          </div>
+        </div>
+
+        <!-- Small floating badge -->
+        <div class="hero-badge-float">
+          <i class="fa-solid fa-shield-halved"></i>
+          <div>
+            <strong>100% Secure</strong>
+            <span>Bank-level encryption</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll hint -->
+    <a href="#about" class="scroll-hint">
+      <i class="fa-solid fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ===== ABOUT / INTRO ===== -->
+  <section class="about-section" id="about">
+    <div class="container about-inner">
+
+      <div class="about-images">
+        <div class="about-img about-img--main">
+          <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=600&q=80" alt="Financial advisors meeting"/>
+        </div>
+        <div class="about-img about-img--secondary">
+          <img src="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=400&q=80" alt="Investment chart"/>
+        </div>
+        <!-- Experience pill -->
+        <div class="about-exp-pill">
+          <span class="exp-number">25<sup>+</sup></span>
+          <span class="exp-label">Years of<br/>Excellence</span>
+        </div>
+      </div>
+
+      <div class="about-text">
+        <span class="section-badge">About Us</span>
+        <h2 class="section-title">We Turn Financial Goals<br/>Into Real Results</h2>
+        <p class="about-lead">
+          PlanVest was founded on the belief that everyone deserves access to
+          world-class financial planning. Our team of certified advisors brings
+          decades of combined experience across wealth management, tax strategy,
+          and investment planning.
+        </p>
+        <div class="about-features">
+          <div class="about-feature">
+            <div class="af-icon"><i class="fa-solid fa-bullseye"></i></div>
+            <div>
+              <h4>Goal-Oriented Planning</h4>
+              <p>Every strategy we build is anchored to your unique milestones.</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="af-icon"><i class="fa-solid fa-lock"></i></div>
+            <div>
+              <h4>Risk-Managed Portfolios</h4>
+              <p>We balance growth with protection to keep your capital safe.</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="af-icon"><i class="fa-solid fa-headset"></i></div>
+            <div>
+              <h4>Dedicated Support</h4>
+              <p>A personal advisor is always a call or message away.</p>
+            </div>
+          </div>
+        </div>
+        <a href="#" class="btn btn--primary">Learn More About Us <i class="fa-solid fa-arrow-up-right"></i></a>
+      </div>
+
     </div>
   </section>
 
-  <!-- ===== SERVICES SECTION ===== -->
-  <section class="services-section" id="services">
+  <!-- ===== SERVICES PREVIEW ===== -->
+  <section class="services-preview">
     <div class="container">
-
       <div class="section-header">
         <span class="section-badge">Our Services</span>
         <h2 class="section-title">Unlock Financial Freedom<br/>With Smart Choices</h2>
         <p class="section-subtitle">
-          Achieve financial independence by making informed, strategic decisions that
-          empower you to build wealth and secure your future.
+          From retirement planning to real estate, our services cover every
+          dimension of your financial life.
         </p>
       </div>
 
       <div class="services-grid">
 
-        <!-- Card 1 -->
         <div class="service-card">
           <div class="card-body">
             <h3><i class="fa-solid fa-chart-line card-icon"></i> Financial Planning</h3>
-            <p>Offering tailored financial advice for clients, covering retirement planning.</p>
+            <p>Tailored financial advice for clients, covering retirement and long-term goals.</p>
           </div>
           <div class="card-image">
             <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400&q=80" alt="Financial Planning"/>
           </div>
-          <a href="services.html" class="card-arrow"><i class="fa-solid fa-arrow-up-right"></i></a>
+          <a href="index.html" class="card-arrow"><i class="fa-solid fa-arrow-up-right"></i></a>
         </div>
 
-        <!-- Card 2 (featured) -->
         <div class="service-card service-card--featured">
           <div class="card-body">
             <h3><i class="fa-solid fa-briefcase card-icon"></i> Portfolio Management</h3>
-            <p>Helps individuals and institutions manage their investment portfolios.</p>
+            <p>Helping individuals and institutions manage and grow their investment portfolios.</p>
           </div>
           <div class="card-image">
             <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=400&q=80" alt="Portfolio Management"/>
           </div>
-          <a href="services.html" class="card-arrow"><i class="fa-solid fa-arrow-up-right"></i></a>
+          <a href="index.html" class="card-arrow"><i class="fa-solid fa-arrow-up-right"></i></a>
         </div>
 
-        <!-- Card 3 -->
         <div class="service-card">
           <div class="card-body">
             <h3><i class="fa-solid fa-building-columns card-icon"></i> Wealth Management</h3>
-            <p>Managing all aspects of a client's wealth, including investments, taxes, etc.</p>
+            <p>Managing all aspects of your wealth, including investments, taxes, and estate.</p>
           </div>
           <div class="card-image">
             <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=400&q=80" alt="Wealth Management"/>
           </div>
-          <a href="services.html" class="card-arrow"><i class="fa-solid fa-arrow-up-right"></i></a>
+          <a href="index.html" class="card-arrow"><i class="fa-solid fa-arrow-up-right"></i></a>
         </div>
 
-        <!-- Card 4 -->
         <div class="service-card">
           <div class="card-body">
             <h3><i class="fa-solid fa-house card-icon"></i> Real Estate Investment</h3>
-            <p>Providing opportunities and advice for investing in real estate.</p>
+            <p>Opportunities and expert advice for investing in residential and commercial property.</p>
           </div>
           <div class="card-image">
             <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=400&q=80" alt="Real Estate Investment"/>
           </div>
-          <a href="#" class="card-arrow"><i class="fa-solid fa-arrow-up-right"></i></a>
+          <a href="index.html" class="card-arrow"><i class="fa-solid fa-arrow-up-right"></i></a>
         </div>
 
-        <!-- Card 5 -->
         <div class="service-card">
           <div class="card-body">
-            <h3><i class="fa-solid fa-file-invoice-dollar card-icon"></i> Tax Optimization</h3>
-            <p>Offering strategies and advice on how to minimize tax liabilities.</p>
+            <h3><i class="fa-solid fa-file-invoice-dollar card-icon"></i> Tax Optimisation</h3>
+            <p>Strategies and advice to legally minimise your tax liabilities every year.</p>
           </div>
           <div class="card-image">
-            <img src="https://images.unsplash.com/photo-1434626881859-194d67b2b86f?w=400&q=80" alt="Tax Optimization"/>
+            <img src="https://images.unsplash.com/photo-1434626881859-194d67b2b86f?w=400&q=80" alt="Tax Optimisation"/>
           </div>
-          <a href="#" class="card-arrow"><i class="fa-solid fa-arrow-up-right"></i></a>
+          <a href="index.html" class="card-arrow"><i class="fa-solid fa-arrow-up-right"></i></a>
         </div>
 
-        <!-- Card 6 -->
         <div class="service-card">
           <div class="card-body">
             <h3><i class="fa-solid fa-umbrella card-icon"></i> Retirement Planning</h3>
-            <p>Developing investment strategies to help individuals reach their retirement goals.</p>
+            <p>Investment strategies to help you reach retirement goals with confidence.</p>
           </div>
           <div class="card-image">
             <img src="https://images.unsplash.com/photo-1573497019236-17f8177b81e8?w=400&q=80" alt="Retirement Planning"/>
           </div>
-          <a href="#" class="card-arrow"><i class="fa-solid fa-arrow-up-right"></i></a>
+          <a href="index.html" class="card-arrow"><i class="fa-solid fa-arrow-up-right"></i></a>
         </div>
 
-      </div><!-- /.services-grid -->
-    </div><!-- /.container -->
+      </div>
+
+      <div class="services-cta">
+        <a href="index.html" class="btn btn--outline">
+          View All Services <i class="fa-solid fa-arrow-up-right"></i>
+        </a>
+      </div>
+    </div>
   </section>
 
-  <!-- ===== STATS BANNER ===== -->
+  <!-- ===== STATS BANNER (reused from services page) ===== -->
   <section class="stats-banner">
     <div class="container stats-inner">
-
       <div class="stats-left">
         <div class="stats-grid">
           <div class="stat-item">
@@ -162,7 +292,6 @@
             <span class="stat-label">Annual ROI</span>
           </div>
         </div>
-
         <div class="partners-row">
           <p>We Collaborate With <span class="highlight">1500+</span> Companies</p>
           <div class="partner-logos">
@@ -172,88 +301,275 @@
           </div>
         </div>
       </div>
-
     </div>
   </section>
 
-  <!-- ===== PRICING SECTION ===== -->
-  <section class="pricing-section" id="pricing">
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="how-section">
     <div class="container">
-
       <div class="section-header">
-        <span class="section-badge">Pricing Plan</span>
-        <h2 class="section-title">Choose The Perfect Plan For<br/>Your Financial Success</h2>
+        <span class="section-badge">How It Works</span>
+        <h2 class="section-title">Get Started in Three<br/>Simple Steps</h2>
         <p class="section-subtitle">
-          Select from our flexible pricing options. We have the right plan to help
-          you grow your wealth and achieve financial success.
+          Our streamlined onboarding gets you from sign-up to a personalised
+          financial plan in under 48 hours.
         </p>
       </div>
 
-      <div class="pricing-grid">
+      <div class="steps-grid">
 
-        <!-- Basic Plan -->
-        <div class="pricing-card">
-          <div class="pricing-icon"><i class="fa-solid fa-seedling"></i></div>
-          <span class="plan-badge">Basic Plan</span>
-          <div class="plan-price">
-            <span class="price-amount">$500</span>
-            <span class="price-period">/month</span>
-          </div>
-          <p class="plan-desc">For newcomers or those looking to establish a solid foundation in finance and investments.</p>
-          <ul class="plan-features">
-            <li><i class="fa-regular fa-circle-check"></i> Comprehensive Portfolio Analysis</li>
-            <li><i class="fa-regular fa-circle-check"></i> Monthly Market Insights</li>
-            <li><i class="fa-regular fa-circle-xmark muted"></i> Access to Basic Financial Tools</li>
-            <li><i class="fa-regular fa-circle-xmark muted"></i> Investment Strategy Recommendations</li>
-          </ul>
-          <a href="services.html" class="btn btn--outline">Select Package <i class="fa-solid fa-arrow-up-right"></i></a>
+        <div class="step-card">
+          <div class="step-number">01</div>
+          <div class="step-icon"><i class="fa-solid fa-user-plus"></i></div>
+          <h3>Create Your Profile</h3>
+          <p>Tell us about your financial goals, risk tolerance, and current assets so we can understand your needs.</p>
         </div>
 
-        <!-- Premium Plan (featured) -->
-        <div class="pricing-card pricing-card--featured">
-          <div class="pricing-icon"><i class="fa-solid fa-chart-pie"></i></div>
-          <span class="plan-badge">Premium Plan</span>
-          <div class="plan-price">
-            <span class="price-amount">$1,500</span>
-            <span class="price-period">/month</span>
-          </div>
-          <p class="plan-desc">For those seeking personalized investment strategies with a deeper level of insight.</p>
-          <ul class="plan-features">
-            <li><i class="fa-regular fa-circle-check"></i> Personalized investment strategy</li>
-            <li><i class="fa-regular fa-circle-check"></i> Priority email and phone support</li>
-            <li><i class="fa-regular fa-circle-check"></i> Quarterly performance reviews</li>
-            <li><i class="fa-regular fa-circle-check"></i> Exclusive webinars &amp; market updates</li>
-          </ul>
-          <a href="services.html" class="btn btn--primary">Select Package <i class="fa-solid fa-arrow-up-right"></i></a>
+        <div class="step-connector"><i class="fa-solid fa-arrow-right"></i></div>
+
+        <div class="step-card step-card--featured">
+          <div class="step-number">02</div>
+          <div class="step-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <h3>Get Your Strategy</h3>
+          <p>Our advisors craft a personalised investment strategy aligned with your timeline and objectives.</p>
         </div>
 
-        <!-- Elite Plan -->
-        <div class="pricing-card">
-          <div class="pricing-icon"><i class="fa-solid fa-crown"></i></div>
-          <span class="plan-badge">Elite Plan</span>
-          <div class="plan-price">
-            <span class="price-amount">$5,000</span>
-            <span class="price-period">/month</span>
-          </div>
-          <p class="plan-desc">For high-net-worth individuals and seasoned investors, the Elite Plan offers comprehensive.</p>
-          <ul class="plan-features">
-            <li><i class="fa-regular fa-circle-check"></i> Everything in Premium Plan</li>
-            <li><i class="fa-regular fa-circle-check"></i> Advanced risk management tools</li>
-            <li><i class="fa-regular fa-circle-check"></i> Tailored portfolio management</li>
-            <li><i class="fa-regular fa-circle-check"></i> VIP support and 24/7 consultation</li>
-          </ul>
-          <a href="services.html" class="btn btn--outline">Select Package <i class="fa-solid fa-arrow-up-right"></i></a>
+        <div class="step-connector"><i class="fa-solid fa-arrow-right"></i></div>
+
+        <div class="step-card">
+          <div class="step-number">03</div>
+          <div class="step-icon"><i class="fa-solid fa-rocket"></i></div>
+          <h3>Grow Your Wealth</h3>
+          <p>Track performance in real time, receive quarterly reviews, and watch your portfolio grow steadily.</p>
         </div>
 
       </div>
     </div>
   </section>
 
-  <!-- ===== FOOTER CTA ===== -->
-  <div class="footer-cta">
-    <p>Any question about our package? <a href="contact.html">Ask Us</a></p>
-    <a href="contact.html" class="btn btn--primary">Contact Us <i class="fa-solid fa-arrow-up-right"></i></a>
-  </div>
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Testimonials</span>
+        <h2 class="section-title">What Our Clients Say</h2>
+        <p class="section-subtitle">
+          Real results from real people who trusted PlanVest to manage their financial future.
+        </p>
+      </div>
+
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card">
+          <div class="tcard-top">
+            <div class="tcard-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <i class="fa-solid fa-quote-right tcard-quote"></i>
+          </div>
+          <p class="tcard-text">
+            "PlanVest completely transformed how I think about investing.
+            My portfolio has grown 22% in just over a year. The guidance was
+            clear, personalised, and stress-free."
+          </p>
+          <div class="tcard-author">
+            <div class="tcard-avatar">AJ</div>
+            <div>
+              <strong>Amara Johnson</strong>
+              <span>Entrepreneur, Lagos</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card testimonial-card--featured">
+          <div class="tcard-top">
+            <div class="tcard-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <i class="fa-solid fa-quote-right tcard-quote"></i>
+          </div>
+          <p class="tcard-text">
+            "The retirement planning service gave me a concrete roadmap. I now
+            know exactly how much to invest each month and what to expect at
+            60. Absolute game-changer."
+          </p>
+          <div class="tcard-author">
+            <div class="tcard-avatar">KM</div>
+            <div>
+              <strong>Kwame Mensah</strong>
+              <span>Senior Engineer, Accra</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="tcard-top">
+            <div class="tcard-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+            </div>
+            <i class="fa-solid fa-quote-right tcard-quote"></i>
+          </div>
+          <p class="tcard-text">
+            "Their tax optimisation strategy saved our business over $30,000
+            last year. The team is incredibly knowledgeable and always available
+            when we need them."
+          </p>
+          <div class="tcard-author">
+            <div class="tcard-avatar">SF</div>
+            <div>
+              <strong>Sara Fitzgerald</strong>
+              <span>CEO, TechVenture Ltd</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="faq-section">
+    <div class="container faq-inner">
+
+      <div class="faq-left">
+        <span class="section-badge">FAQ</span>
+        <h2 class="section-title">Common Questions<br/>Answered</h2>
+        <p class="section-subtitle" style="text-align:left; margin:0;">
+          Still have questions? Our team is happy to help.
+        </p>
+        <a href="#" class="btn btn--primary" style="margin-top:28px;">
+          Contact Support <i class="fa-solid fa-arrow-up-right"></i>
+        </a>
+      </div>
+
+      <div class="faq-list">
+
+        <details class="faq-item" open>
+          <summary>
+            <span>How do I get started with PlanVest?</span>
+            <i class="fa-solid fa-plus faq-icon"></i>
+          </summary>
+          <p>Simply create a free profile, complete the financial goals questionnaire, and one of our advisors will reach out within 24 hours to schedule your onboarding call.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>What is the minimum investment required?</span>
+            <i class="fa-solid fa-plus faq-icon"></i>
+          </summary>
+          <p>Our Basic Plan has no minimum portfolio requirement. For Premium and Elite plans, minimums start at $10,000 and $100,000 respectively to ensure we can deliver meaningful portfolio diversification.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>Are my funds and data safe?</span>
+            <i class="fa-solid fa-plus faq-icon"></i>
+          </summary>
+          <p>Absolutely. We use bank-level 256-bit AES encryption, two-factor authentication, and are fully compliant with international financial data protection regulations. We never hold your funds directly.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>Can I change my plan at any time?</span>
+            <i class="fa-solid fa-plus faq-icon"></i>
+          </summary>
+          <p>Yes. You can upgrade or downgrade your plan at any time with no penalties. Changes take effect at the start of your next billing cycle.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>Do you offer services outside the US?</span>
+            <i class="fa-solid fa-plus faq-icon"></i>
+          </summary>
+          <p>We currently serve clients across North America, Europe, and Africa. We are actively expanding to additional regions — check our coverage map or contact us for your specific country.</p>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA BANNER ===== -->
+  <section class="cta-banner">
+    <div class="cta-banner__overlay"></div>
+    <div class="container cta-banner__inner">
+      <div class="cta-banner__text">
+        <h2>Ready to Take Control of<br/>Your Financial Future?</h2>
+        <p>Join over 2,400 investors who are already building wealth with PlanVest.</p>
+      </div>
+      <div class="cta-banner__actions">
+        <a href="index.html" class="btn btn--primary">Get Started Today <i class="fa-solid fa-arrow-up-right"></i></a>
+        <a href="#" class="btn btn--ghost-light">Schedule a Free Call <i class="fa-solid fa-phone"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+
+      <div class="footer-brand">
+        <a href="home.html" class="nav-logo" style="margin-bottom:12px; display:inline-flex;">
+          <i class="fa-solid fa-seedling"></i> PlanVest
+        </a>
+        <p>Smart financial planning for individuals, families, and institutions. Build wealth with confidence.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="index.html"><i class="fa-solid fa-chevron-right fa-xs"></i> Financial Planning</a></li>
+          <li><a href="index.html"><i class="fa-solid fa-chevron-right fa-xs"></i> Portfolio Management</a></li>
+          <li><a href="index.html"><i class="fa-solid fa-chevron-right fa-xs"></i> Wealth Management</a></li>
+          <li><a href="index.html"><i class="fa-solid fa-chevron-right fa-xs"></i> Tax Optimisation</a></li>
+          <li><a href="index.html"><i class="fa-solid fa-chevron-right fa-xs"></i> Retirement Planning</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#"><i class="fa-solid fa-chevron-right fa-xs"></i> About Us</a></li>
+          <li><a href="#"><i class="fa-solid fa-chevron-right fa-xs"></i> Our Team</a></li>
+          <li><a href="#"><i class="fa-solid fa-chevron-right fa-xs"></i> Careers</a></li>
+          <li><a href="#"><i class="fa-solid fa-chevron-right fa-xs"></i> Blog</a></li>
+          <li><a href="#"><i class="fa-solid fa-chevron-right fa-xs"></i> Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Get In Touch</h4>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-location-dot"></i> 14 Finance Ave, New York, NY</li>
+          <li><i class="fa-solid fa-phone"></i> +1 (800) 555-0199</li>
+          <li><i class="fa-solid fa-envelope"></i> hello@planvest.com</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2025 PlanVest. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
 
 </body>
 </html>
