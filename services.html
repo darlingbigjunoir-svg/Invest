@@ -2,259 +2,498 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>PlanVest – Services</title>
-
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
-
-  <!-- Font Awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
-
-  <!-- External CSS -->
-  <link rel="stylesheet" href="css/style.css"/>
- <link rel="stylesheet" href="css/services.css"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pages — Planvest</title>
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 </head>
 <body>
 
-  <!-- ===== NAVBAR ===== -->
-  <header class="navbar">
-    <div class="nav-container">
-      <a href="#" class="nav-logo">
-        <i class="fa-solid fa-seedling"></i> PlanVest
-      </a>
-      <nav class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="about.html">About Us</a>
-        <a href="services.html" class="has-dropdown">Services <i class="fa-solid fa-chevron-down fa-xs"></i></a>
-        <a href="pages.html" class="has-dropdown">Pages <i class="fa-solid fa-chevron-down fa-xs"></i></a>
-        <a href="contact.html">Contact Us</a>
-      </nav>
-      <button class="nav-mobile-toggle" aria-label="Toggle menu">
-        <i class="fa-solid fa-bars"></i>
+  <!-- =============================================
+       NAVBAR
+  ============================================= -->
+  <header>
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <div class="nav-inner" id="navMenu">
+
+        <!-- Logo -->
+        <a href="index.html" class="nav-logo" aria-label="Planvest Home">
+          <span class="nav-logo-icon">
+            <svg viewBox="0 0 18 18" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="2,14 6,9 10,11 16,4"/>
+              <polyline points="13,4 16,4 16,7"/>
+            </svg>
+          </span>
+          Planvest
+        </a>
+
+        <!-- Nav links -->
+        <ul class="nav-links" role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li>
+            <a href="services.html" class="active has-dropdown">
+              Services
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="pages.html" class="has-dropdown">
+              Pages
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg>
+            </a>
+          </li>
+          <li><a href="contact.html" class="nav-contact">Contact Us</a></li>
+        </ul>
+
+      </div>
+
+      <!-- Mobile hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
       </button>
-    </div>
+    </nav>
   </header>
 
-  <!-- ===== HERO BANNER ===== -->
-  <section class="hero-banner">
-    <div class="hero-overlay"></div>
-    <div class="hero-content">
-      <h1 class="hero-title">Services</h1>
-      <p class="hero-breadcrumb">
-        <a href="index.html">Home</a>
-        <i class="fa-solid fa-arrow-right fa-xs"></i>
-        <span>Services</span>
-      </p>
-    </div>
-  </section>
+  <main>
 
-  <!-- ===== SERVICES SECTION ===== -->
-  <section class="services-section" id="services">
-    <div class="container">
-
-      <div class="section-header">
-        <span class="section-badge">Our Services</span>
-        <h2 class="section-title">Unlock Financial Freedom<br/>With Smart Choices</h2>
-        <p class="section-subtitle">
-          Achieve financial independence by making informed, strategic decisions that
-          empower you to build wealth and secure your future.
-        </p>
+    <!-- =============================================
+         HERO BANNER
+    ============================================= -->
+    <section class="hero-banner" aria-label="Page header">
+      <div class="hero-banner-bg" aria-hidden="true"></div>
+      <div class="hero-banner-content">
+        <h1>Pages</h1>
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 12l4-4-4-4"/></svg>
+          <span aria-current="page">Pages</span>
+        </nav>
       </div>
+    </section>
 
-      <div class="services-grid">
+    <!-- =============================================
+         SERVICES SECTION
+    ============================================= -->
+    <section class="services-section" id="services">
+      <div class="container">
 
-        <!-- Card 1 -->
-        <div class="service-card">
-          <div class="card-body">
-            <h3><i class="fa-solid fa-chart-line card-icon"></i> Financial Planning</h3>
-            <p>Offering tailored financial advice for clients, covering retirement planning.</p>
-          </div>
-          <div class="card-image">
-            <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400&q=80" alt="Financial Planning"/>
-          </div>
-          <a href="services.html" class="card-arrow" aria-label="Learn more about Financial Planning"><i class="fa-solid fa-arrow-up-right"></i></a>
+        <header class="section-header">
+          <span class="section-tag">Our Services</span>
+          <h2 class="section-title">Unlock Financial Freedom<br>With Smart Choices</h2>
+          <p class="section-subtitle">
+            Achieve financial independence by making informed, strategic decisions that empower
+            you to build wealth and secure your future.
+          </p>
+        </header>
+
+        <div class="services-grid">
+
+          <!-- Card 1 — Financial Planning -->
+          <article class="service-card">
+            <div class="service-card-body">
+              <h3>Financial Planning</h3>
+              <p>Offering tailored financial advice for clients, covering retirement planning.</p>
+            </div>
+            <div class="service-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&q=80"
+                alt="Financial planning consultation"
+                loading="lazy"
+              />
+              <a href="services/financial-planning.html" class="service-arrow" aria-label="Learn more about Financial Planning">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 13L13 3M13 3H7M13 3v6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 2 — Portfolio Management (Featured) -->
+          <article class="service-card featured">
+            <div class="service-card-body">
+              <h3>Portfolio Management</h3>
+              <p>Helps individuals and institutions manage their investment portfolios.</p>
+            </div>
+            <div class="service-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=600&q=80"
+                alt="Portfolio management meeting"
+                loading="lazy"
+              />
+              <a href="services/portfolio-management.html" class="service-arrow" aria-label="Learn more about Portfolio Management">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 13L13 3M13 3H7M13 3v6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 3 — Wealth Management -->
+          <article class="service-card">
+            <div class="service-card-body">
+              <h3>Wealth Management</h3>
+              <p>Managing all aspects of a client's wealth, including investments, taxes, etc.</p>
+            </div>
+            <div class="service-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=600&q=80"
+                alt="Wealth management discussion"
+                loading="lazy"
+              />
+              <a href="services/wealth-management.html" class="service-arrow" aria-label="Learn more about Wealth Management">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 13L13 3M13 3H7M13 3v6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 4 — Real Estate Investment -->
+          <article class="service-card">
+            <div class="service-card-body">
+              <h3>Real Estate Investment</h3>
+              <p>Providing opportunities and advice for investing in real estate.</p>
+            </div>
+            <div class="service-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&q=80"
+                alt="Real estate investment models"
+                loading="lazy"
+              />
+              <a href="services/real-estate.html" class="service-arrow" aria-label="Learn more about Real Estate Investment">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 13L13 3M13 3H7M13 3v6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 5 — Tax Optimization -->
+          <article class="service-card">
+            <div class="service-card-body">
+              <h3>Tax Optimization</h3>
+              <p>Offering strategies and advice on how to minimize tax liabilities.</p>
+            </div>
+            <div class="service-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=600&q=80"
+                alt="Tax optimization documents"
+                loading="lazy"
+              />
+              <a href="services/tax-optimization.html" class="service-arrow" aria-label="Learn more about Tax Optimization">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 13L13 3M13 3H7M13 3v6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 6 — Retirement Planning -->
+          <article class="service-card">
+            <div class="service-card-body">
+              <h3>Retirement Planning</h3>
+              <p>Developing investment strategies to help individuals reach their retirement goals.</p>
+            </div>
+            <div class="service-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?w=600&q=80"
+                alt="Retirement planning session"
+                loading="lazy"
+              />
+              <a href="services/retirement-planning.html" class="service-arrow" aria-label="Learn more about Retirement Planning">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 13L13 3M13 3H7M13 3v6"/></svg>
+              </a>
+            </div>
+          </article>
+
         </div>
+      </div>
+    </section>
 
-        <!-- Card 2 (featured) -->
-        <div class="service-card service-card--featured">
-          <div class="card-body">
-            <h3><i class="fa-solid fa-briefcase card-icon"></i> Portfolio Management</h3>
-            <p>Helps individuals and institutions manage their investment portfolios.</p>
-          </div>
-          <div class="card-image">
-            <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=400&q=80" alt="Portfolio Management"/>
-          </div>
-          <a href="services.html" class="card-arrow" aria-label="Learn more about Portfolio Management"><i class="fa-solid fa-arrow-up-right"></i></a>
-        </div>
+    <!-- =============================================
+         STATS BANNER
+    ============================================= -->
+    <section class="stats-section" aria-label="Company statistics">
+      <div class="container">
+        <div class="stats-banner">
 
-        <!-- Card 3 -->
-        <div class="service-card">
-          <div class="card-body">
-            <h3><i class="fa-solid fa-building-columns card-icon"></i> Wealth Management</h3>
-            <p>Managing all aspects of a client's wealth, including investments, taxes, etc.</p>
-          </div>
-          <div class="card-image">
-            <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=400&q=80" alt="Wealth Management"/>
-          </div>
-          <a href="services.html" class="card-arrow" aria-label="Learn more about Wealth Management"><i class="fa-solid fa-arrow-up-right"></i></a>
-        </div>
-
-        <!-- Card 4 -->
-        <div class="service-card">
-          <div class="card-body">
-            <h3><i class="fa-solid fa-house card-icon"></i> Real Estate Investment</h3>
-            <p>Providing opportunities and advice for investing in real estate.</p>
-          </div>
-          <div class="card-image">
-            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=400&q=80" alt="Real Estate Investment"/>
-          </div>
-          <a href="#" class="card-arrow" aria-label="Learn more about Real Estate Investment"><i class="fa-solid fa-arrow-up-right"></i></a>
-        </div>
-
-        <!-- Card 5 -->
-        <div class="service-card">
-          <div class="card-body">
-            <h3><i class="fa-solid fa-file-invoice-dollar card-icon"></i> Tax Optimization</h3>
-            <p>Offering strategies and advice on how to minimize tax liabilities.</p>
-          </div>
-          <div class="card-image">
-            <img src="https://images.unsplash.com/photo-1434626881859-194d67b2b86f?w=400&q=80" alt="Tax Optimization"/>
-          </div>
-          <a href="#" class="card-arrow" aria-label="Learn more about Tax Optimization"><i class="fa-solid fa-arrow-up-right"></i></a>
-        </div>
-
-        <!-- Card 6 -->
-        <div class="service-card">
-          <div class="card-body">
-            <h3><i class="fa-solid fa-umbrella card-icon"></i> Retirement Planning</h3>
-            <p>Developing investment strategies to help individuals reach their retirement goals.</p>
-          </div>
-          <div class="card-image">
-            <img src="https://images.unsplash.com/photo-1573497019236-17f8177b81e8?w=400&q=80" alt="Retirement Planning"/>
-          </div>
-          <a href="#" class="card-arrow" aria-label="Learn more about Retirement Planning"><i class="fa-solid fa-arrow-up-right"></i></a>
-        </div>
-
-      </div><!-- /.services-grid -->
-    </div><!-- /.container -->
-  </section>
-
-  <!-- ===== STATS BANNER ===== -->
-  <section class="stats-banner">
-    <div class="container stats-inner">
-
-      <div class="stats-left">
-        <div class="stats-grid">
           <div class="stat-item">
-            <span class="stat-number">25+</span>
-            <span class="stat-label">Years Experience</span>
+            <p class="stat-number">25+</p>
+            <p class="stat-label">Years Experience</p>
           </div>
-          <div class="stat-item stat-item--accent">
-            <span class="stat-number">98%</span>
-            <span class="stat-label">Client Satisfaction</span>
-          </div>
+
           <div class="stat-item">
-            <span class="stat-number">150+</span>
-            <span class="stat-label">Expert Team</span>
+            <p class="stat-number accent">98%</p>
+            <p class="stat-label">Client Satisfaction</p>
           </div>
-          <div class="stat-item stat-item--accent">
-            <span class="stat-number">15%</span>
-            <span class="stat-label">Annual ROI</span>
-          </div>
-        </div>
 
-        <div class="partners-row">
-          <p>We Collaborate With <span class="highlight">1500+</span> Companies</p>
-          <div class="partner-logos">
-            <span class="partner-logo"><i class="fa-solid fa-circle-nodes"></i> Logoipsum</span>
-            <span class="partner-logo"><i class="fa-regular fa-circle"></i> Logoipsum</span>
-            <span class="partner-logo"><i class="fa-solid fa-infinity"></i> Logoipsum</span>
+          <div class="stat-item">
+            <p class="stat-number">150+</p>
+            <p class="stat-label">Expert Team</p>
           </div>
+
+          <div class="stat-item">
+            <p class="stat-number accent">15%</p>
+            <p class="stat-label">Annual ROI</p>
+          </div>
+
+          <!-- Footer row -->
+          <div class="stats-footer">
+            <p>We Collaborate With <span>1500+ Companies</span></p>
+
+            <div class="partner-logos" aria-label="Partner logos">
+              <div class="partner-logo">
+                <span class="partner-logo-icon">
+                  <svg viewBox="0 0 14 14" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="M7 4v3l2 2"/></svg>
+                </span>
+                <span>Logoipsum</span>
+              </div>
+              <div class="partner-logo">
+                <span class="partner-logo-icon">
+                  <svg viewBox="0 0 14 14" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="10" height="10" rx="2"/><path d="M5 7h4M7 5v4"/></svg>
+                </span>
+                <span>Logoipsum</span>
+              </div>
+              <div class="partner-logo">
+                <span class="partner-logo-icon">
+                  <svg viewBox="0 0 14 14" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="1.5" aria-hidden="true"><polygon points="7,2 13,11 1,11"/></svg>
+                </span>
+                <span>logo ipsum</span>
+              </div>
+            </div>
+          </div>
+
         </div>
       </div>
+    </section>
 
-    </div>
-  </section>
+    <!-- =============================================
+         PRICING SECTION
+    ============================================= -->
+    <section class="pricing-section" id="pricing">
+      <div class="container">
 
-  <!-- ===== PRICING SECTION ===== -->
-  <section class="pricing-section" id="pricing">
+        <header class="section-header">
+          <span class="section-tag">Pricing Plan</span>
+          <h2 class="section-title">Choose The Perfect Plan For<br>Your Financial Success</h2>
+          <p class="section-subtitle">
+            Select from our flexible pricing options. We have the right plan to help you
+            grow your wealth and achieve financial success.
+          </p>
+        </header>
+
+        <div class="pricing-grid">
+
+          <!-- Basic Plan -->
+          <article class="pricing-card">
+            <div class="plan-icon" aria-hidden="true">
+              <svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="8" height="8" rx="1.5"/>
+                <rect x="15" y="3" width="8" height="8" rx="1.5"/>
+                <rect x="3" y="15" width="8" height="8" rx="1.5"/>
+                <rect x="15" y="15" width="8" height="8" rx="1.5"/>
+              </svg>
+            </div>
+            <span class="plan-badge">Basic Plan</span>
+            <div class="plan-price">
+              <span class="amount">$500</span>
+              <span class="period">/month</span>
+            </div>
+            <p class="plan-desc">For newcomers or those looking to establish a solid foundation in finance and investments.</p>
+            <ul class="plan-features" role="list">
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5l2.5 2.5L8 3"/></svg>
+                </span>
+                Comprehensive Portfolio Analysis
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5l2.5 2.5L8 3"/></svg>
+                </span>
+                Monthly Market Insights
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5l2.5 2.5L8 3"/></svg>
+                </span>
+                Access to Basic Financial Tools
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5l2.5 2.5L8 3"/></svg>
+                </span>
+                Investment Strategy Recommendations
+              </li>
+            </ul>
+            <button class="plan-cta" type="button">
+              Select Package
+              <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12L12 2M12 2H7M12 2v5"/></svg>
+            </button>
+          </article>
+
+          <!-- Premium Plan (Featured) -->
+          <article class="pricing-card featured" aria-label="Recommended plan">
+            <div class="plan-icon" aria-hidden="true">
+              <svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 3l2.5 5 5.5.8-4 3.9.9 5.5L13 16l-4.9 2.6.9-5.5L5 9.8l5.5-.8L13 3z"/>
+              </svg>
+            </div>
+            <span class="plan-badge">Premium Plan</span>
+            <div class="plan-price">
+              <span class="amount">$1,500</span>
+              <span class="period">/month</span>
+            </div>
+            <p class="plan-desc">For those seeking personalized investment strategies with a deeper level of insight.</p>
+            <ul class="plan-features" role="list">
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5l2.5 2.5L8 3"/></svg>
+                </span>
+                Personalized investment strategy
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5l2.5 2.5L8 3"/></svg>
+                </span>
+                Priority email and phone support
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5l2.5 2.5L8 3"/></svg>
+                </span>
+                Quarterly performance reviews
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5l2.5 2.5L8 3"/></svg>
+                </span>
+                Exclusive webinars &amp; market updates
+              </li>
+            </ul>
+            <button class="plan-cta" type="button">
+              Select Package
+              <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12L12 2M12 2H7M12 2v5"/></svg>
+            </button>
+          </article>
+
+          <!-- Elite Plan -->
+          <article class="pricing-card">
+            <div class="plan-icon" aria-hidden="true">
+              <svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="13" cy="13" r="10"/>
+                <path d="M13 8v5l3 3"/>
+              </svg>
+            </div>
+            <span class="plan-badge">Elite Plan</span>
+            <div class="plan-price">
+              <span class="amount">$5,000</span>
+              <span class="period">/month</span>
+            </div>
+            <p class="plan-desc">For high-net-worth individuals and seasoned investors, the Elite Plan offers comprehensive services.</p>
+            <ul class="plan-features" role="list">
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5l2.5 2.5L8 3"/></svg>
+                </span>
+                Everything in Premium Plan
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5l2.5 2.5L8 3"/></svg>
+                </span>
+                Advanced risk management tools
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5l2.5 2.5L8 3"/></svg>
+                </span>
+                Tailored portfolio management
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5l2.5 2.5L8 3"/></svg>
+                </span>
+                VIP support and 24/7 consultation
+              </li>
+            </ul>
+            <button class="plan-cta" type="button">
+              Select Package
+              <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12L12 2M12 2H7M12 2v5"/></svg>
+            </button>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =============================================
+       CONTACT BAR
+  ============================================= -->
+  <aside class="contact-bar" aria-label="Contact prompt">
     <div class="container">
-
-      <div class="section-header">
-        <span class="section-badge">Pricing Plan</span>
-        <h2 class="section-title">Choose The Perfect Plan For<br/>Your Financial Success</h2>
-        <p class="section-subtitle">
-          Select from our flexible pricing options. We have the right plan to help
-          you grow your wealth and achieve financial success.
-        </p>
-      </div>
-
-      <div class="pricing-grid">
-
-        <!-- Basic Plan -->
-        <div class="pricing-card">
-          <div class="pricing-icon"><i class="fa-solid fa-seedling"></i></div>
-          <span class="plan-badge">Basic Plan</span>
-          <div class="plan-price">
-            <span class="price-amount">$500</span>
-            <span class="price-period">/month</span>
-          </div>
-          <p class="plan-desc">For newcomers or those looking to establish a solid foundation in finance and investments.</p>
-          <ul class="plan-features">
-            <li><i class="fa-regular fa-circle-check"></i> Comprehensive Portfolio Analysis</li>
-            <li><i class="fa-regular fa-circle-check"></i> Monthly Market Insights</li>
-            <li><i class="fa-regular fa-circle-xmark muted"></i> Access to Basic Financial Tools</li>
-            <li><i class="fa-regular fa-circle-xmark muted"></i> Investment Strategy Recommendations</li>
-          </ul>
-          <a href="services.html" class="btn btn--outline">Select Package <i class="fa-solid fa-arrow-up-right"></i></a>
-        </div>
-
-        <!-- Premium Plan (featured) -->
-        <div class="pricing-card pricing-card--featured">
-          <div class="pricing-icon"><i class="fa-solid fa-chart-pie"></i></div>
-          <span class="plan-badge">Premium Plan</span>
-          <div class="plan-price">
-            <span class="price-amount">$1,500</span>
-            <span class="price-period">/month</span>
-          </div>
-          <p class="plan-desc">For those seeking personalized investment strategies with a deeper level of insight.</p>
-          <ul class="plan-features">
-            <li><i class="fa-regular fa-circle-check"></i> Personalized investment strategy</li>
-            <li><i class="fa-regular fa-circle-check"></i> Priority email and phone support</li>
-            <li><i class="fa-regular fa-circle-check"></i> Quarterly performance reviews</li>
-            <li><i class="fa-regular fa-circle-check"></i> Exclusive webinars &amp; market updates</li>
-          </ul>
-          <a href="services.html" class="btn btn--primary">Select Package <i class="fa-solid fa-arrow-up-right"></i></a>
-        </div>
-
-        <!-- Elite Plan -->
-        <div class="pricing-card">
-          <div class="pricing-icon"><i class="fa-solid fa-crown"></i></div>
-          <span class="plan-badge">Elite Plan</span>
-          <div class="plan-price">
-            <span class="price-amount">$5,000</span>
-            <span class="price-period">/month</span>
-          </div>
-          <p class="plan-desc">For high-net-worth individuals and seasoned investors, the Elite Plan offers comprehensive.</p>
-          <ul class="plan-features">
-            <li><i class="fa-regular fa-circle-check"></i> Everything in Premium Plan</li>
-            <li><i class="fa-regular fa-circle-check"></i> Advanced risk management tools</li>
-            <li><i class="fa-regular fa-circle-check"></i> Tailored portfolio management</li>
-            <li><i class="fa-regular fa-circle-check"></i> VIP support and 24/7 consultation</li>
-          </ul>
-          <a href="services.html" class="btn btn--outline">Select Package <i class="fa-solid fa-arrow-up-right"></i></a>
-        </div>
-
-      </div>
+      <p>Any question about our packages? Ask Us</p>
+      <button class="contact-btn" type="button">
+        Contact Us
+        <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12L12 2M12 2H7M12 2v5"/></svg>
+      </button>
     </div>
-  </section>
+  </aside>
 
-  <!-- ===== FOOTER CTA ===== -->
-  <div class="footer-cta">
-    <p>Any question about our package? <a href="contact.html">Ask Us</a></p>
-    <a href="contact.html" class="btn btn--primary">Contact Us <i class="fa-solid fa-arrow-up-right"></i></a>
-  </div>
+  <!-- =============================================
+       SCRIPTS
+  ============================================= -->
+  <script>
+    // Mobile nav toggle
+    const hamburger = document.getElementById('hamburger');
+    const navMenu   = document.getElementById('navMenu');
+
+    hamburger.addEventListener('click', () => {
+      const isOpen = navMenu.classList.toggle('open');
+      hamburger.setAttribute('aria-expanded', isOpen);
+    });
+
+    // Close nav when a link is clicked
+    navMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Close nav when clicking outside
+    document.addEventListener('click', (e) => {
+      if (!navMenu.contains(e.target) && !hamburger.contains(e.target)) {
+        navMenu.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    // Animate stats on scroll (Intersection Observer)
+    const statNumbers = document.querySelectorAll('.stat-number');
+
+    const animateStat = (el) => {
+      const target  = parseFloat(el.textContent.replace(/[^0-9.]/g, ''));
+      const suffix  = el.textContent.replace(/[0-9.]/g, '');
+      const isFloat = el.textContent.includes('.');
+      let start = 0;
+      const duration = 1400;
+      const step = timestamp => {
+        if (!start) start = timestamp;
+        const progress = Math.min((timestamp - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        const current = eased * target;
+        el.textContent = (isFloat ? current.toFixed(1) : Math.round(current)) + suffix;
+        if (progress < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          animateStat(entry.target);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.6 });
+
+    statNumbers.forEach(el => observer.observe(el));
+  </script>
 
 </body>
 </html>
