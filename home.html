@@ -16,6 +16,14 @@
 
   <!-- Homepage-specific styles -->
   <link rel="stylesheet" href="css/home.css"/>
+  <style>
+    .bar-fill--stocks { width: 68%; }
+    .bar-fill--real-estate { width: 20%; }
+    .bar-fill--bonds { width: 12%; }
+    .faq-subtitle { text-align: left; margin: 0; }
+    .faq-support-btn { margin-top: 28px; }
+    .footer-logo { margin-bottom: 12px; display: inline-flex; }
+  </style>
 </head>
 <body>
 
@@ -83,17 +91,17 @@
           <div class="snapshot-bars">
             <div class="bar-item">
               <div class="bar-label">Stocks</div>
-              <div class="bar-track"><div class="bar-fill" style="width:68%"></div></div>
+              <div class="bar-track"><div class="bar-fill bar-fill--stocks"></div></div>
               <div class="bar-pct">68%</div>
             </div>
             <div class="bar-item">
               <div class="bar-label">Real Estate</div>
-              <div class="bar-track"><div class="bar-fill" style="width:20%"></div></div>
+              <div class="bar-track"><div class="bar-fill bar-fill--real-estate"></div></div>
               <div class="bar-pct">20%</div>
             </div>
             <div class="bar-item">
               <div class="bar-label">Bonds</div>
-              <div class="bar-track"><div class="bar-fill bar-fill--muted" style="width:12%"></div></div>
+              <div class="bar-track"><div class="bar-fill bar-fill--muted bar-fill--bonds"></div></div>
               <div class="bar-pct">12%</div>
             </div>
           </div>
@@ -119,7 +127,7 @@
     </div>
 
     <!-- Scroll hint -->
-    <a href="about.html" class="scroll-hint">
+    <a href="about.html" class="scroll-hint" title="Scroll to About section" aria-label="Scroll to About section">
       <i class="fa-solid fa-chevron-down"></i>
     </a>
   </section>
@@ -202,7 +210,7 @@
           <div class="card-image">
             <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400&q=80" alt="Financial Planning"/>
           </div>
-          <a href="index.html" class="card-arrow"><i class="fa-solid fa-arrow-up-right"></i></a>
+          <a href="index.html" class="card-arrow" aria-label="View Financial Planning details"><i class="fa-solid fa-arrow-up-right"></i></a>
         </div>
 
         <div class="service-card service-card--featured">
@@ -213,7 +221,7 @@
           <div class="card-image">
             <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=400&q=80" alt="Portfolio Management"/>
           </div>
-          <a href="index.html" class="card-arrow"><i class="fa-solid fa-arrow-up-right"></i></a>
+          <a href="index.html" class="card-arrow" aria-label="View Portfolio Management details"><i class="fa-solid fa-arrow-up-right"></i></a>
         </div>
 
         <div class="service-card">
@@ -224,7 +232,7 @@
           <div class="card-image">
             <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=400&q=80" alt="Wealth Management"/>
           </div>
-          <a href="index.html" class="card-arrow"><i class="fa-solid fa-arrow-up-right"></i></a>
+          <a href="index.html" class="card-arrow" aria-label="View Wealth Management details"><i class="fa-solid fa-arrow-up-right"></i></a>
         </div>
 
         <div class="service-card">
@@ -235,7 +243,7 @@
           <div class="card-image">
             <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=400&q=80" alt="Real Estate Investment"/>
           </div>
-          <a href="index.html" class="card-arrow"><i class="fa-solid fa-arrow-up-right"></i></a>
+          <a href="index.html" class="card-arrow" aria-label="View Real Estate Investment details"><i class="fa-solid fa-arrow-up-right"></i></a>
         </div>
 
         <div class="service-card">
@@ -246,7 +254,7 @@
           <div class="card-image">
             <img src="https://images.unsplash.com/photo-1434626881859-194d67b2b86f?w=400&q=80" alt="Tax Optimisation"/>
           </div>
-          <a href="index.html" class="card-arrow"><i class="fa-solid fa-arrow-up-right"></i></a>
+          <a href="index.html" class="card-arrow" aria-label="View Tax Optimisation details"><i class="fa-solid fa-arrow-up-right"></i></a>
         </div>
 
         <div class="service-card">
@@ -257,7 +265,7 @@
           <div class="card-image">
             <img src="https://images.unsplash.com/photo-1573497019236-17f8177b81e8?w=400&q=80" alt="Retirement Planning"/>
           </div>
-          <a href="index.html" class="card-arrow"><i class="fa-solid fa-arrow-up-right"></i></a>
+          <a href="index.html" class="card-arrow" aria-label="View Retirement Planning details"><i class="fa-solid fa-arrow-up-right"></i></a>
         </div>
 
       </div>
@@ -440,10 +448,10 @@
       <div class="faq-left">
         <span class="section-badge">FAQ</span>
         <h2 class="section-title">Common Questions<br/>Answered</h2>
-        <p class="section-subtitle" style="text-align:left; margin:0;">
+        <p class="section-subtitle faq-subtitle">
           Still have questions? Our team is happy to help.
         </p>
-        <a href="#" class="btn btn--primary" style="margin-top:28px;">
+        <a href="contact.html" class="btn btn--primary faq-support-btn">>
           Contact Support <i class="fa-solid fa-arrow-up-right"></i>
         </a>
       </div>
@@ -514,7 +522,7 @@
     <div class="container footer-top">
 
       <div class="footer-brand">
-        <a href="home.html" class="nav-logo" style="margin-bottom:12px; display:inline-flex;">
+        <a href="home.html" class="nav-logo footer-logo">
           <i class="fa-solid fa-seedling"></i> PlanVest
         </a>
         <p>Smart financial planning for individuals, families, and institutions. Build wealth with confidence.</p>
