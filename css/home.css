@@ -112,7 +112,6 @@
 
 .hero-snapshot {
   background: rgba(255,255,255,.10);
-  backdrop-filter: blur(18px);
   border: 1px solid rgba(255,255,255,.18);
   border-radius: 20px;
   padding: 28px;
